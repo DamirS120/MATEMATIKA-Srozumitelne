@@ -6525,3 +6525,110 @@ body.page-scio .scio-anketa-extra .sc-chip {
         height: clamp(110px, calc(100svh - 505px), 262px);
     }
 }
+
+
+/* ============================================================
+   Domovská stránka: tmavé hero s mřížkou (jako podstránky)
+============================================================ */
+body.page-index .hero-intro {
+    background-color: #0e1a40;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+        radial-gradient(ellipse at 75% 40%, rgba(59, 130, 246, 0.35), transparent 60%);
+    background-size: 44px 44px, 44px 44px, 100% 100%;
+}
+
+body.page-index .hero-intro h1.hero-big-title {
+    color: #ffffff !important; /* .hero-split-title má !important */
+}
+
+body.page-index .hero-intro h1.hero-big-title .highlight-alt {
+    color: #ffb454;
+}
+
+body.page-index .hero-intro .hero-intro-cta {
+    background: #ffffff;
+    color: #0e1a40;
+}
+
+body.page-index .hero-intro .hero-intro-cta-outline {
+    background: transparent;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+body.page-index .hero-intro .hero-photo-blob {
+    opacity: 0.25;
+}
+
+/* ============================================================
+   Mobil: karta "Kdo tě bude učit?" - klidnější, bez ilustrace
+   a bez zbytečných boxů
+============================================================ */
+@media (max-width: 600px) {
+    .lektor-card .lektor-deco {
+        display: none;
+    }
+
+    .lektor-card-top {
+        margin-bottom: 4px;
+    }
+
+    .lektor-card-top h2 {
+        margin: 0 0 8px;
+        font-size: 1.6rem;
+    }
+
+    .lektor-card-top h2::after {
+        display: none;
+    }
+
+    /* odrážky: jen čistý seznam s oddělovači */
+    .lektor-card .simple-check-list {
+        gap: 0;
+        margin-bottom: 22px;
+    }
+
+    .lektor-card .simple-check-list li {
+        background: none;
+        border-radius: 0;
+        padding: 12px 0;
+        border-bottom: 1px solid #e6ecf7;
+        font-size: 1rem;
+        font-weight: 600;
+        gap: 12px;
+    }
+
+    .lektor-card .simple-check-list li:last-child {
+        border-bottom: none;
+    }
+
+    .lektor-card .check-deco {
+        display: none;
+    }
+
+    /* osobně / online: dvě jednoduché volby bez barevných výplní */
+    .lektor-card .lektor-mode,
+    .lektor-card .lektor-mode:nth-child(1),
+    .lektor-card .lektor-mode:nth-child(2) {
+        background-color: #ffffff;
+        border: 1.5px solid #dbe3f5;
+        border-radius: 14px;
+        padding: 12px 14px;
+    }
+
+    .lektor-card .lektor-mode:has(input:checked),
+    .lektor-card .lektor-mode:nth-child(2):has(input:checked) {
+        background-color: #f4f7ff;
+        border-color: var(--primary);
+    }
+
+    .lektor-card .lektor-mode:nth-child(2) .lektor-mode-icon {
+        color: var(--primary);
+    }
+
+    .lektor-card .lektor-mode-icon {
+        background: #eef3ff;
+    }
+}
