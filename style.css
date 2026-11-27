@@ -6632,3 +6632,10 @@ body.page-index .hero-intro .hero-photo-blob {
         background: #eef3ff;
     }
 }
+
+/* Individuální: delší H1 (3 řádky) - fotka v hero o něco nižší, ať se hero vejde na obrazovku */
+@media (max-width: 600px) {
+    .ix-hero .hero-visual {
+        height: clamp(110px, calc(100svh - 545px), 262px);
+    }
+}
