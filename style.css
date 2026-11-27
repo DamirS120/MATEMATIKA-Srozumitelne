@@ -6639,3 +6639,16 @@ body.page-index .hero-intro .hero-photo-blob {
         height: clamp(110px, calc(100svh - 545px), 262px);
     }
 }
+
+
+/* Hero na indexu: průhledné tlačítko má při najetí světlou výplň (výchozí hover se kvůli specificitě nepoužil) */
+body.page-index .hero-intro .hero-intro-cta-outline:hover {
+    background: #ffffff;
+    color: #0e1a40;
+}
+
+/* SCIO a Individuální: nakloněný rámeček v hero nesmí přečuhovat do šířky stránky */
+.sc-hero,
+.ix-hero {
+    overflow-x: clip;
+}
