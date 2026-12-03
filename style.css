@@ -6652,3 +6652,11 @@ body.page-index .hero-intro .hero-intro-cta-outline:hover {
 .ix-hero {
     overflow-x: clip;
 }
+
+
+/* Planšet i počítač: mezera mezi tmavým hero a řadou výhod na indexu (do 900 px ji dává --sec-gap) */
+@media (min-width: 901px) {
+    body.page-index:not(.page-faq) .hero-facts-row {
+        margin-top: 56px;
+    }
+}
